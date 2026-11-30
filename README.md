@@ -4,9 +4,17 @@ Planejamento do kick-off ao go-live da plataforma MoveFit (cliente VivaForma, co
 
 ## Quadro no Figma (para avaliação)
 
-Quadro de planejamento da parte da Pessoa 2 (linha do tempo, riscos e custos): [abrir no Figma (FigJam, Page 2)](https://www.figma.com/board/gvyAlS7gw2mgTxSmC2zncl/planejamento-WebFlow---MoveFit?node-id=7-109)
+[Abrir o quadro completo no Figma (FigJam)](https://www.figma.com/board/gvyAlS7gw2mgTxSmC2zncl/planejamento-WebFlow---MoveFit?node-id=0-1&t=NjcRA7SpM4uzgIif-1)
 
-O quadro tem quatro blocos:
+O arquivo tem duas páginas:
+
+**Page 1 — parte da Pessoa 1 (stakeholders, governança, escopo e mudanças)**
+- **Área 1:** matriz de stakeholders (poder × interesse), com o engajamento atual e o desejado.
+- **Área 2:** governança e RACI, com quem decide o quê.
+- **Área 3:** escopo em três colunas (incluído, condicional e fora do escopo), com as três decisões em destaque e as restrições principais.
+- **Área 4:** fluxo de mudanças, com o exemplo do pedido de QR Code.
+
+**Page 2 — parte da Pessoa 2 (linha do tempo, riscos e custos)**
 - **Linha do tempo**, de 26/11/2026 a 25/03/2027, com entregas, homologações e a janela do piloto.
 - **Riscos**, em post-its, separados por tema e por severidade.
 - **Custo**, com meta, teto e estimativa.
