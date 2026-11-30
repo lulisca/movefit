@@ -14,7 +14,7 @@ Cobre os documentos 01 a 04 (Stakeholders, RACI, Escopo e Backlog), que são do 
 
 | Tema | Decisão | O que falta |
 |---|---|---|
-| Fernanda Lopes no Mapa de Stakeholders | Fica **só em "Consultar e envolver"**, como diz a tabela (poder médio, interesse alto) | No item 4 do Mapa, tirar o trecho "Fernanda Lopes nos marcos não relacionados ao módulo financeiro" de "Manter satisfeito" e ajustar o trecho de "Manter informado e envolver". O prompt do quadro já usa essa decisão |
+| Fernanda Lopes no Mapa de Stakeholders | Fica **só em "Consultar e envolver"**, como diz a tabela (poder médio, interesse alto) | No item 4 do Mapa, tirar o trecho "Fernanda Lopes nos marcos não relacionados ao módulo financeiro" de "Manter satisfeito" e ajustar o trecho de "Manter informado e envolver". |
 
 **Motivo:** um stakeholder não deve aparecer em dois quadrantes da mesma matriz. A frequência "por marco financeiro" já explica que o envolvimento dela varia.
 

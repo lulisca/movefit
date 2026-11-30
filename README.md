@@ -28,12 +28,9 @@ O arquivo tem duas páginas:
 | `06-Cronograma.md` | Marcos, atividades, dependências do cliente e caminho crítico |
 | `07-Custos.md` | Custo estimado, capacidade e a decisão sobre o custo acima do teto |
 | `08-Riscos.md` | Registro de riscos |
-| `09-Prompt-Whiteboard-Pessoa1.md` | Prompt do quadro da Pessoa 1 |
-| `10-Prompt-Whiteboard-Pessoa2.md` | Prompt do quadro da Pessoa 2 |
 | `11-Decisoes-Kickoff-Pessoa2.md` | Decisões da Pessoa 2 e respostas para o kick-off |
 | `12-Observacoes-Pessoa1-Kickoff.md` | Observações sobre a parte da Pessoa 1 |
 | `13` a `16` | Comunicação, Mudanças, Qualidade e Go-live (Pessoa 3) |
-| `17-Prompt-Whiteboard-Pessoa3.md` | Prompt do quadro da Pessoa 3 |
 | `18-Decisoes-Kickoff-Pessoa3.md` | Decisões da Pessoa 3 |
 
 ## Decisão sobre o custo
