@@ -59,9 +59,15 @@ Cada item tem a decisão, o motivo, a fonte e uma resposta curta caso alguém pe
 - A menor tarifa da equipe é R$ 85/h. Mesmo com as 1.840 h todas nessa tarifa, o custo seria R$ 156.400, acima da meta. A meta equivale a R$ 84,78/h, abaixo de qualquer tarifa.
 - Para caber no teto, o projeto teria cerca de 1.489 h, ou seja 351 h a menos.
 - Trocar o mix de perfis não resolve: a economia por hora trocada é de R$ 30 a R$ 40, então seriam necessárias de 990 a 1.320 h trocadas, mais da metade do projeto.
-**Decisão:** não reduzir o custo no papel. Mostrar o problema e escalar. O que dá para reduzir (horas ou teto) é decisão da gestão de operações ou de mudança de escopo.
-**Ação única:** antes do kick-off, a Camila pergunta à gestão se as 1.840 h e o teto são compatíveis com as tarifas e qual é o plano de alocação real. O risco R-20 fica aberto até a resposta.
-**Frase para a apresentação:** "Identificamos que, com as tarifas do kit, o custo ultrapassa o teto. Não corrigimos no papel: abrimos o risco R-20 e a decisão está com a gestão." Observação: o kit diz que as horas são só referência comercial, então a conta é uma estimativa nossa, e não um erro do handoff.
+**Decisão:** não reduzir o custo no papel e não cortar escopo nem horas. Mostrar o problema e pedir à gestão de operações uma **exceção do teto e da margem** (opção C do Custos, seção 5): custo de cerca de R$ 207,6 mil e margem de cerca de 27,4% em vez de 40%. É proposta nossa, **ainda não aprovada**. O kit não diz que existe exceção de margem nem quem a aprova (confirmar no Bloco E).
+**Por que a exceção e não as outras:**
+- **Reduzir cerca de 351 h:** são 19% do projeto e o kit não quantifica a economia. QA (102%) e implantação (141%) já passam da capacidade, e a folga até o piloto é zero. Cortar horas é cortar teste, treinamento ou ensaio, onde a recepção não pode parar.
+- **Trocar o mix de perfis:** economiza R$ 30 a R$ 40 por hora trocada e exigiria trocar de 990 a 1.320 horas. Serve onde der, mas não fecha o gap.
+- **Mudar o escopo:** o escopo e o preço fechado de R$ 286.000 estão assinados, PB-24 e PB-25 são contratados e a mudança exige o Henrique. Expõe ao cliente um problema de custo interno, sem folga até 08/03, e só reduz as horas dos itens cortados.
+- **Exceção:** o problema é interno (o cliente pagou o que combinou), não mexe em escopo, prazo nem nos riscos do piloto e se resolve com uma decisão da gestão.
+**O que a escolha custa:** margem menor (cerca de 27,4%), reserva de R$ 12.000 já consumida, possível precedente e dependência de aprovação. Se a gestão negar, voltamos a adiar o PB-26, depois mover o PB-25 e só então mudança de escopo (Cronograma, seção 7).
+**Ação única:** antes do kick-off, a Camila pergunta à gestão se as 1.840 h e o teto são compatíveis com as tarifas e qual é o plano de alocação real, e leva o pedido de exceção. O risco R-20 fica aberto até a resposta. A pergunta é proposta do grupo, não uma regra do kit.
+**Frase para a apresentação:** "Identificamos que, com as tarifas do kit, o custo ultrapassa o teto. Não corrigimos no papel nem cortamos escopo: abrimos o risco R-20 e pedimos à gestão uma exceção do teto e da margem." Observação: o kit diz que as horas são só referência comercial, então a conta é uma estimativa nossa, e não um erro do handoff.
 **Fonte:** Bloco E do handoff.
 **Se perguntarem:** "Por que não mostrou um custo dentro do teto?" → Porque os dados do kit não permitem. Um custo no papel sem base esconderia o problema, e o risco R-20 existe para ele ser tratado.
 
@@ -92,3 +98,7 @@ Estas são **suposições nossas**, separadas das premissas PR-01 a PR-10 do Esc
 | Por que tantas entregas parciais? | Para validar cedo com os usuários-chave e não concentrar tudo na semana do piloto |
 | A equipe dá conta em horas? | Sim: as 1.840 h usam 78% da capacidade de 16 semanas. Mas QA (102%) e implantação (141%) passam da capacidade da própria função e precisam de apoio |
 | Qual o maior risco? | Custo acima do teto (R-20), seguido de usuários-chave indisponíveis (R-02), migração (R-06) e E2/E3 sem folga (R-15) |
+| Como vão resolver o custo? | Pedindo à gestão de operações uma exceção do teto e da margem (cerca de 27,4% em vez de 40%). Não cortamos escopo nem horas. Ainda depende de aprovação |
+| Por que não cortaram horas? | Cortar 351 h (19%) atingiria teste, treinamento e ensaio do piloto, onde QA e implantação já estão acima da capacidade e não há folga |
+| Por que não mudaram o escopo? | O escopo e o preço fechado estão assinados, a mudança exige o Henrique e só reduziria as horas dos itens cortados |
+| E se a gestão não aceitar a exceção? | Adiamos o PB-26, movemos o PB-25 para depois do go-live e só então abrimos mudança de escopo com o Henrique |

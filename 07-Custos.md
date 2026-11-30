@@ -97,18 +97,32 @@ O kit não diz quantas horas cada ajuste economizaria, então aqui só aparece *
 
 ### Ação registrada
 
-O custo **não foi corrigido no papel**, porque o kit não traz dados para isso. A ação é única: antes do kick-off, a Camila leva à gestão de operações a pergunta **"as 1.840 h e o teto de R$ 168 mil são compatíveis com as tarifas da equipe? Qual é o plano de alocação real?"**. Enquanto não houver resposta, o risco R-20 permanece aberto.
+O custo **não foi corrigido no papel**, porque o kit não traz dados para isso. A ação é única: antes do kick-off, a Camila leva à gestão de operações a pergunta **"as 1.840 h e o teto de R$ 168 mil são compatíveis com as tarifas da equipe? Qual é o plano de alocação real?"**. Enquanto não houver resposta, o risco R-20 permanece aberto. A pergunta e o pedido de exceção (decisão abaixo) são proposta do grupo: o kit não define essa ação.
 
-### Opções que dependem de decisão externa
+### Decisão do grupo: pedir exceção do teto e da margem (opção C)
 
-Estas são opções para o grupo e a gestão decidirem. Eu não escolho entre elas.
+**Decisão:** manter o escopo, o prazo e as horas planejadas e pedir à gestão de operações uma exceção. Ela aceitaria o custo estimado de cerca de **R$ 207,6 mil**, acima do teto de R$ 168.000, com margem bruta de cerca de **27,4%** em vez do mínimo de 40%.
 
-| Opção | Efeito | Observação |
-|---|---|---|
-| A. Reduzir horas em cerca de 351 h | Cabe no teto | O handoff cita componentes já usados pela WEBFLOW (PP-01), que poderiam reduzir o desenvolvimento, mas não diz quanto |
-| B. Rever o mix de perfis | Reduz o custo médio por hora | Limitado pela capacidade de cada função (seção 3) e só cobre uma parte do gap |
-| C. Pedir exceção do teto ou da margem | Mantém o escopo | Decisão da gestão de operações (Eduardo Viana), fora do projeto |
-| D. Mudança de escopo com o cliente | Reduz esforço | Exige Henrique (RACI). O escopo já está assinado |
+**Situação:** proposta do grupo, **ainda não aprovada**. O kit não diz que existe exceção de margem nem quem a aprova (confirmar no Bloco E). A gestão de operações (Eduardo Viana) é quem recebe o relatório de custo, e por isso a pergunta vai para ela. O R-20 só fecha com a resposta.
+
+**As quatro opções e o que decidimos:**
+
+| Opção | Efeito | Decisão | Por quê |
+|---|---|---|---|
+| A. Reduzir horas em cerca de 351 h | Cabe no teto | Não adotada | São 19% do projeto. O kit não quantifica a economia (PP-01 não tem número). QA (102%) e implantação (141%) já passam da capacidade da função, e a folga até o piloto é zero: cortar horas significaria cortar teste, treinamento ou ensaio onde a recepção não pode parar |
+| B. Rever o mix de perfis | Reduz o custo médio por hora | Não adotada como solução | Cada hora trocada economiza de R$ 30 a R$ 40, e seriam necessárias de 990 a 1.320 horas trocadas. Limitada pela capacidade de cada função (seção 3). Pode ser usada onde der, mas não fecha o gap |
+| **C. Exceção do teto e da margem** | **Mantém escopo, prazo e horas** | **Escolhida** | O problema é interno: o cliente pagou o preço fechado. Não mexe em escopo, marcos nem nos riscos do piloto, não envolve o cliente e se resolve com uma decisão da gestão |
+| D. Mudança de escopo com o cliente | Reduz esforço | Não adotada | O escopo e o preço (R$ 286.000) estão assinados; PB-24 e PB-25 são contratados. Exige o Henrique e a autoridade comercial da WEBFLOW, expõe ao cliente um problema de custo interno e reabre a negociação sem folga até 08/03. O corte só reduz as horas dos itens cortados, que o kit não permite quantificar |
+
+**O que essa escolha custa (dizer com franqueza):**
+- A margem fica em cerca de 27,4% (o teto dava 41,3% e o mínimo é 40%).
+- A reserva de R$ 12.000 já está consumida.
+- Pode abrir precedente para outros projetos.
+- Depende de aprovação. Sem ela, a decisão não vale.
+
+**Se a gestão negar a exceção:** voltar às opções A e D, nesta ordem, seguindo o Cronograma (seção 7): adiar o PB-26 (com aprovação da Juliana) e validar o reaproveitamento de componentes (PP-01); depois mover o PB-25 para depois do go-live; só então abrir mudança de escopo com o Henrique.
+
+**Controle:** as horas continuam sendo acompanhadas a cada 15 dias. Se a exceção for aprovada, o valor aprovado passa a ser o novo limite de controle, e qualquer estouro acima dele volta à gestão (seção 6).
 
 ## 6. Reserva de R$ 12.000
 

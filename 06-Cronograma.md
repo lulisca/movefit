@@ -10,6 +10,7 @@
 |---|---|
 | Kick-off | quinta, 26/11/2026 |
 | 16 semanas (proposta comercial) | 18/03/2027 |
+| Integrações e preparação do piloto (E3, Bloco F) | 22/02 a 05/03/2027 |
 | Piloto da Unidade Centro | segunda, 08/03/2027 |
 | Operação assistida (5 dias úteis) | 08/03 a 12/03/2027 |
 | 120 dias corridos (OS) e expansão/encerramento | 26/03/2027 |
@@ -69,7 +70,7 @@ Ajustes de planejamento aplicados nesta versão estão marcados com **(ajuste)**
 | C-21 | Dashboard de inadimplência | PB-10 | 08/02 | 19/02 | Bruna |
 | C-22b | Testes técnicos da parte 2 da E2 | — | 15/02 | 19/02 | Larissa |
 | C-23b | **Homologação E2, parte 2** (portal, Pagar.me e inadimplência) | — | 22/02 | 26/02 | Juliana, Fernanda |
-| **E3 — Integrações e preparação do piloto** | | | | | |
+| **E3 — Integrações e preparação do piloto (janela do kit: 22/02 a 05/03; C-24 a C-28 começam antes, como antecipação)** | | | | | |
 | C-24 | Migração: carga de validação 1 (usa os dados da E1 no HML) **(ajuste)** | PB-11 | 25/01 | 29/01 | Diego, Paulo |
 | C-25 | Migração: carga de validação 2 **(ajuste)** | PB-11 | 15/02 | 17/02 | Diego, Paulo |
 | C-26 | Validação da situação do aluno | PB-20 | 01/02 | 12/02 | Bruna |

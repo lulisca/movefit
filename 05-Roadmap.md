@@ -35,9 +35,11 @@ Distribuir os 34 itens do Product Backlog em entregas homologáveis alinhadas ao
 | E1 | 1ª entrega | 07/12/2026 a 22/01/2027 | 22/01/2027 | 29/01/2027 |
 | E2 (parte 1: agenda, reservas e avaliação) | 2ª entrega | 04/01 a 05/02/2027 | 05/02/2027 (entrega parcial) | 16/02/2027 |
 | E2 (parte 2: portal, Pagar.me e inadimplência) | 2ª entrega | 25/01 a 19/02/2027 | 19/02/2027 | 26/02/2027 |
-| E3 | Prep. do piloto | 25/01 a 26/02/2027 | 26/02/2027 | 05/03/2027 |
+| E3 | Prep. do piloto | 22/02 a 26/02/2027* | 26/02/2027 | 05/03/2027 |
 | Piloto | Piloto | Go/No-Go 05/03, cutover 06 e 07/03 | — | Go-live 08/03/2027 |
 | E4 | Expansão e encerramento | 15/03 a 25/03/2027 | — | Aceite final 25/03/2027 |
+
+\* A janela da E3 segue o kit (Bloco F): preparação do piloto de 22/02 a 05/03. Catraca (desde 18/01), migração (cargas de validação em 25/01 e 15/02), validação da situação do aluno (desde 01/02) e painel (desde 15/02) começam antes, como antecipação para reduzir risco; a entrega (26/02) e a homologação (01 a 05/03) ficam dentro da janela.
 
 ## 5. Itens do Backlog por entrega
 
