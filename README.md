@@ -31,5 +31,3 @@ O quadro tem quatro blocos:
 ## Decisão sobre o custo
 
 Com as tarifas do kit, o custo estimado é de cerca de R$ 207,6 mil, acima do teto de R$ 168.000. O grupo decidiu manter escopo, prazo e horas e pedir à gestão de operações uma exceção do teto e da margem (margem de cerca de 27,4% em vez de 40%). É uma proposta do grupo, ainda não aprovada. Os argumentos estão em `07-Custos.md` e em `11-Decisoes-Kickoff-Pessoa2.md`.
-
-> Os valores de custo, teto e margem são internos da WEBFLOW e aparecem aqui apenas para a apresentação da escola.
