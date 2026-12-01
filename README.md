@@ -6,6 +6,8 @@ Planejamento do kick-off ao go-live da plataforma MoveFit (cliente VivaForma, co
 
 [Abrir o quadro completo no Figma (FigJam)](https://www.figma.com/board/gvyAlS7gw2mgTxSmC2zncl/planejamento-WebFlow---MoveFit?node-id=0-1&t=NjcRA7SpM4uzgIif-1)
 
+[Abrir a apresentação do kick-off](https://www.figma.com/deck/a2B1CzXsXd4GzOhV3A00pk)
+
 O arquivo tem duas páginas:
 
 **Page 1 — parte da Pessoa 1 (stakeholders, governança, escopo e mudanças)**
